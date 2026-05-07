@@ -1,0 +1,4 @@
+target/
+*.class
+dependency-reduced-pom.xml
+output/
